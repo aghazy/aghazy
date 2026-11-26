@@ -2,8 +2,8 @@
 
 ### Hi, I'm Ahmed Ghazy 👋
 
-- 🤖 **Now:** Senior Founding Engineer @ **Bizrah** (Dubai), building AI agents for accounting
-- 🚀 **Before:** Founding Engineer @ **Ask Feather** (SF) and a stealth startup (Athens)
+- 🤖 **Now:** Senior Founding Engineer [**@bizrah**](https://github.com/bizrah) (Dubai), building AI agents for accounting
+- 🚀 **Before:** Founding Engineer [**@askfeather**](https://github.com/askfeather) (SF) and a stealth startup (Athens)
 - 🏗️ **Founder:** co-founded and exited **BSlashed**, a software studio
 - 🌍 **8+ years** shipping with teams in 🇪🇬 🇩🇪 🇬🇷 🇦🇪 🇬🇧 🇺🇸
 - 🏅 [**LangChain Certified Agent Engineer**](https://certs.langchain.com/0a468fd9-c59e-4aab-8848-6db5e18389fd) · Next.js · Angular · Google UX · Apple Search Ads
