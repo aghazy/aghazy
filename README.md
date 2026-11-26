@@ -1,14 +1,15 @@
-<a href="https://certs.langchain.com/0a468fd9-c59e-4aab-8848-6db5e18389fd"><img src="assets/lcae-badge.png" align="right" width="150" alt="LangChain Certified Agent Engineer"/></a>
+<a href="https://certs.langchain.com/0a468fd9-c59e-4aab-8848-6db5e18389fd"><img src="assets/lcae-badge.png" align="right" width="190" alt="LangChain Certified Agent Engineer"/></a>
 
-### Hi, I'm Ahmed Ghazy 👋
+## Hi, I'm Ahmed Ghazy 👋
 
-**Senior Founding Engineer @ Bizrah**, building AI agents for finance. Full-stack, product-minded, MBA.
+*Building products users remember, not just pages they scroll.*
 
-8+ years in startups · co-founded and exited **BSlashed** · founding engineer at Bizrah (Dubai), Ask Feather (SF) and a stealth startup (Athens).
-
-🏅 [**LangChain Certified Agent Engineer**](https://certs.langchain.com/0a468fd9-c59e-4aab-8848-6db5e18389fd) · Next.js · Angular · Google UX Design · Apple Search Ads
-
-🌐 [ahmedghazy.xyz](https://ahmedghazy.xyz) · 💼 [LinkedIn](https://linkedin.com/in/aghazy) · ✉️ [a.ghazy500@gmail.com](mailto:a.ghazy500@gmail.com)
+- 🤖 **Now:** Senior Founding Engineer @ **Bizrah** (Dubai), building AI agents for accounting
+- 🚀 **Before:** Founding Engineer @ **Ask Feather** (SF) and a stealth startup (Athens)
+- 🏗️ **Founder:** co-founded and exited **BSlashed**, a software studio
+- 🌍 **8+ years** shipping with teams in 🇪🇬 🇩🇪 🇬🇷 🇦🇪 🇬🇧 🇺🇸
+- 🏅 [**LangChain Certified Agent Engineer**](https://certs.langchain.com/0a468fd9-c59e-4aab-8848-6db5e18389fd) · Next.js · Angular · Google UX · Apple Search Ads
+- 🎓 **MBA**, Heriot-Watt · **B.Sc. Computer Science & Engineering**, German University in Cairo
 
 <br clear="right"/>
 
@@ -38,5 +39,3 @@
 <img src="assets/stack.svg" height="40" alt="TypeScript, React, Next.js, Node.js, PostgreSQL, AWS, Firebase, Three.js, Tailwind, Docker, Python, Swift"/>
 
 **+ AI:** LangChain · LangGraph · LangSmith · LLM orchestration · tool-calling agents · evals · React Native
-
-🎓 MBA, Heriot-Watt (Edinburgh Business School) · B.Sc. Computer Science & Engineering, German University in Cairo
