@@ -1,8 +1,6 @@
 <a href="https://certs.langchain.com/0a468fd9-c59e-4aab-8848-6db5e18389fd"><img src="assets/lcae-badge.png" align="right" width="190" alt="LangChain Certified Agent Engineer"/></a>
 
-## Hi, I'm Ahmed Ghazy 👋
-
-*Building products users remember, not just pages they scroll.*
+### Hi, I'm Ahmed Ghazy 👋
 
 - 🤖 **Now:** Senior Founding Engineer @ **Bizrah** (Dubai), building AI agents for accounting
 - 🚀 **Before:** Founding Engineer @ **Ask Feather** (SF) and a stealth startup (Athens)
