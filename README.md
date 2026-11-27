@@ -11,7 +11,7 @@
 
 <br clear="right"/>
 
-#### 🎮 Indie games I've built and published: 65K+ downloads · 100+ countries
+#### 🎮 Indie games I've built and published: 80K+ downloads · 100+ countries
 
 <table>
 <tr>
